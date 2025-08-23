@@ -1,0 +1,3 @@
+/Users/suhasp/AndroidStudioProjects/GaussianSplattingAndroid/app/.cxx/Debug/5w5p5103/arm64-v8a/CMakeFiles/gaussiansplatting.dir
+/Users/suhasp/AndroidStudioProjects/GaussianSplattingAndroid/app/.cxx/Debug/5w5p5103/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/suhasp/AndroidStudioProjects/GaussianSplattingAndroid/app/.cxx/Debug/5w5p5103/arm64-v8a/CMakeFiles/rebuild_cache.dir

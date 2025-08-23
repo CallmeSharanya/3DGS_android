@@ -1,0 +1,27 @@
+{
+  "buildFiles": [
+    "/Users/suhasp/AndroidStudioProjects/GaussianSplattingAndroid/app/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/suhasp/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/suhasp/AndroidStudioProjects/GaussianSplattingAndroid/app/.cxx/Debug/54t715n2/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/suhasp/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/suhasp/AndroidStudioProjects/GaussianSplattingAndroid/app/.cxx/Debug/54t715n2/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "gaussiansplatting::@6890427a1f51a3e7e1df": {
+      "artifactName": "gaussiansplatting",
+      "abi": "x86",
+      "output": "/Users/suhasp/AndroidStudioProjects/GaussianSplattingAndroid/app/build/intermediates/cxx/Debug/54t715n2/obj/x86/libgaussiansplatting.so",
+      "runtimeFiles": []
+    }
+  }
+}
